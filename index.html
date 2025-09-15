@@ -1,0 +1,2468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elhkmdar Book Shop</title>
+  <link rel="shortcut icon" href="assets/imgs/books.png" type="image/x-icon" />
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/aos.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+
+</head>
+
+<body>
+
+  <!-- --------------------------------------------------------Navbar Start ------------------------------------------------------------------- -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-gradient fixed-top" dir="rtl">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="assets/imgs/logo.png" alt="logo" width="120" height="40" />
+      </a>
+
+      <button class="navbar-toggler border-0 text-light" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">الصفحة الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">من نحن</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              الفئات
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark text-center" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">خيالية</a></li>
+              <li><a class="dropdown-item" href="#">تنمية بشرية</a></li>
+              <li>
+                <hr class="dropdown-divider" />
+              </li>
+              <li><a class="dropdown-item" href="#">دينية</a></li>
+              <li><a class="dropdown-item" href="#">رعب</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">الصفحات</a>
+          </li>
+        </ul>
+        <a class="nav-link text-white" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+          aria-controls="offcanvasExample">
+          <span>السلة</span>
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </div>
+
+
+    </div>
+  </nav>
+  <!-- --------------------------------------------------------Navbar End ------------------------------------------------------------------- -->
+
+  <!-- --------------------------------------------------------Hero Section Start ------------------------------------------------------------------- -->
+  <main>
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active position-relative">
+          <img src="assets/imgs/2.jpg" class="d-block w-100" alt="..." />
+          <div class="overlay"></div>
+          <div class="carousel-caption " data-aos="fade-up" data-aos-duration="1000">
+            <h2>راحتك مهمة بالنسبة لنا</h2>
+            <p>افضل موقع لشراء الكتب اونلاين وبعملتك المحلية</p>
+            <button class="btn btn-dark">تسوق الان</button>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+          <img src="assets/imgs/11.jpg" class="d-block w-100" alt="..." />
+          <div class="overlay"></div>
+          <div class="carousel-caption">
+            <h2>الجودة سمتنا</h2>
+            <p>كل ما تريده واكثر سوف يصلك الى المنزل بافضل جودة</p>
+            <button class="btn btn-dark">تسوق الان</button>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative">
+          <img src="assets/imgs/22.jpg" class="d-block w-100" alt="..." />
+          <div class="overlay"></div>
+          <div class="carousel-caption">
+            <h2>سعادتك هدفنا</h2>
+            <p>عروض يومية تجبرك علي الشراء كثيرا</p>
+            <button class="btn btn-dark">تسوق الان</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <i class="fa-solid fa-angles-left myicon"></i>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <i class="fa-solid fa-angles-right myicon"></i>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </main>
+  <!-- --------------------------------------------------------Hero Section End ------------------------------------------------------------------- -->
+  <!-- -------------------------------------------------------- Section2 Start ------------------------------------------------------------------- -->
+
+<section id="products" class="text-center mt-5" dir="rtl">
+    <div class="d-flex justify-content-center">
+      <h2 class="titl text-center pb-2" data-aos="fade-up" data-aos-duration="1000">
+        الكتب
+      </h2>
+    </div>
+    <div class="mt-4 mb-5 button-group filter-button-group" data-aos="fade-up" data-aos-duration="1000">
+      <button class="btn btn-p m-2 " data-filter="*">الكل</button>
+      <button class="btn btn-p m-2" data-filter=".best">الاكثر مبيعا</button>
+      <button class="btn btn-p m-2" data-filter=".features">السمات</button>
+      <button class="btn btn-p m-2" data-filter=".new">الاحدث</button>
+      <button class="btn btn-p m-2" data-filter=".discounds">التخفيضات</button>
+    </div>
+
+    <div class="container">
+      <div class="d-flex justify-content-lg-evenly flex-wrap xgrid"  data-aos="fade-up" data-aos-duration="1000">
+        <!-- best -->
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best  " 
+          data-bs-toggle="modal" data-bs-target="#exampleModal">
+          <img src="assets/imgs/zekola.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">ارض زيكولا</h5>
+            <p class="card-text price-color fw-bold">70EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal1">
+          <img src="assets/imgs/amareta.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">اماريتا ارض زيكولا2</h5>
+            <p class="card-text price-color fw-bold">75EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal2">
+          <img src="assets/imgs/wady-elzeab.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">
+              وادي الذئاب المنسية
+            </h5>
+            <p class="card-text price-color fw-bold">75EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal24">
+          <img src="assets/imgs/entihkrestos.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">
+              انتيخريستوس
+            </h5>
+            <p class="card-text price-color fw-bold">90EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best new" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal25">
+          <img src="assets/imgs/arss.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">
+ارسس            </h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 best new" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal26">
+          <img src="assets/imgs/arss2.jpeg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">
+ارسس2            </h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+      
+        <!-- /best -->
+
+         <!-- new -->
+         <!-- /new -->
+
+         <!-- discounds -->
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal4">
+          <img src="assets/imgs/khouf.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">خوف</h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal5">
+          <img src="assets/imgs/khouf2.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">خوف2</h5>
+            <p class="card-text price-color fw-bold">70EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal6">
+          <img src="assets/imgs/khouf3.png" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">خوف3</h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds"
+          data-bs-toggle="modal" data-bs-target="#exampleModal27">
+          <img src="assets/imgs/garten1.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">قواعد جارتين</h5>
+            <p class="card-text price-color fw-bold">70EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal29">
+          <img src="assets/imgs/garten2.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">دقات الشامو</h5>
+            <p class="card-text price-color fw-bold">70EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 discounds" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal28">
+          <img src="assets/imgs/garten3.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">امواج اكما</h5>
+            <p class="card-text price-color fw-bold">70EGP</p>
+          </div>
+        </div>
+         <!-- /discounds -->
+
+         <!-- features -->
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal3">
+          <img src="assets/imgs/youtopia.png" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color">يوتوبيا</h5>
+            <p class="card-text price-color fw-bold">100EGP</p>
+          </div>
+        </div>
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal7">
+          <img src="assets/imgs/ajej.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">اجيج</h5>
+            <p class="card-text price-color fw-bold">75EGP</p>
+          </div>
+        </div>
+
+
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal30">
+          <img src="assets/imgs/shaitan.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color">الشيطان يحكي</h5>
+            <p class="card-text price-color fw-bold">90EGP</p>
+          </div>
+        </div>
+
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal9">
+          <img src="assets/imgs/father.jpeg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">الاب الغني والاب الفقير</h5>
+            <p class="card-text price-color fw-bold">100EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal10">
+          <img src="assets/imgs/fanellamobalah.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color">فن اللامبالاه</h5>
+            <p class="card-text price-color fw-bold">100EGP</p>
+          </div>
+        </div>
+
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal20">
+          <img src="assets/imgs/quran.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">رسالى من القران</h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal21">
+          <img src="assets/imgs/elnaby.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color">رسالة من النبي</h5>
+            <p class="card-text price-color fw-bold">800EGP</p>
+          </div>
+        </div>
+
+
+        <div class="card m-2 bg-dark rounded p-3 mt-4 features" 
+          data-bs-toggle="modal" data-bs-target="#exampleModal23">
+          <img src="assets/imgs/elsahaba.jpg" class="card-img-top" alt="..." width="150px" height="250px" />
+          <div class="card-body">
+            <div class="rate">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h5 class="card-title price-color arab">رسالة من الصحابة</h5>
+            <p class="card-text price-color fw-bold">80EGP</p>
+          </div>
+        </div>
+         <!-- /features -->
+  
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- -------------------------------------------------------- Section2 End ------------------------------------------------------------------- -->
+
+  <!-- -------------------------------------------------------- Section3 Start ------------------------------------------------------------------- -->
+
+  <section id="contactus" class="contact text-center mt-5" dir="rtl">
+    <div class="overlay"></div>
+    <div class="content text-light w-75 mx-auto">
+      <h2 class="titl d-inline-block pb-2 mt-5 mb-4" data-aos="fade-up" data-aos-duration="1000">
+        تواصل معنا
+      </h2>
+      <p class="pb-4 pppp arab" data-aos="zoom-in-down" data-aos-duration="1000">
+        يقدم لك موقعنا تجربة فريدة في عالم شراء الكتب الكترونيا، وسهل
+        الاستخدام عند الحاجة إلى شراء أي كتاب أو رواية، ونؤكد لك أنك ستعثر على
+        شيء يعجبك في مكتبتنا.
+      </p>
+
+      <div class="input-group mb-3" dir="ltr">
+        <input type="text" class="form-control input bg-dark border-0 text-light" placeholder="Email : "
+          aria-label="Recipient's username" aria-describedby="button-addon2" data-aos="fade-right"
+          data-aos-duration="1000" />
+        <button class="btn text-light" type="button" id="button-addon2" data-aos="fade-left" data-aos-duration="1000">
+          اشترك
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- -------------------------------------------------------- Section3 End ------------------------------------------------------------------- -->
+
+  <!-- -------------------------------------------------------- Section4 Start ------------------------------------------------------------------- -->
+
+  <section id="special-order" class="mt-5 special" dir="rtl">
+    <div class="container rounded p-5">
+      <div class="d-flex justify-content-center">
+        <h2 class="titl d-inline-block mt-5" data-aos="fade-up" data-aos-duration="1000">
+          طلبية خاصة
+        </h2>
+      </div>
+      <div class="row mt-5">
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="zoom-in-right" data-aos-duration="1000">
+          <label for="" class="text-light pb-1">الاسم</label>
+          <input type="text" class="form-control bg-dark text-light border-0 sh" placeholder="ادخل اسمك: " />
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="zoom-in-left" data-aos-duration="1000">
+          <label for="" class="text-light pb-1">البريد الاكتروني</label>
+          <input type="email" class="form-control bg-dark text-light border-0 sh"
+            placeholder="ادخل بريدك الالكتروني: " />
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="zoom-in-right" data-aos-duration="1000">
+          <label for="" class="text-light pb-1">رقم الموبايل</label>
+          <input type="number" class="form-control bg-dark text-light border-0 sh" placeholder="ادخل رقم الموبايل: " />
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="zoom-in-left" data-aos-duration="1000">
+          <label for="" class="text-light pb-1">عنوان الرسالة</label>
+          <input type="text" class="form-control bg-dark text-light border-0 sh" placeholder="ادخل عنوان الرسالة: " />
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-12" data-aos="zoom-in-up" data-aos-duration="1000">
+          <label for="" class="text-light pb-1">تفاصيل الطلبية</label>
+          <textarea class="form-control bg-dark text-light border-0 sh" placeholder="ادخل تفاصيل الطلبية: "></textarea>
+        </div>
+      </div>
+
+      <div class="row mt-4 mb-5">
+        <div class="col-12 text-center">
+          <button class="btn booot w-25" data-aos="zoom-down" data-aos-duration="1000">
+            ارسال
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- -------------------------------------------------------- Section4 End ------------------------------------------------------------------- -->
+
+  <!-- -------------------------------------------------------- Section5 Start ------------------------------------------------------------------- -->
+
+  <section id="bestselling" class="mt-5 rrrrr">
+    <div class="container">
+      <div class="d-flex justify-content-center">
+        <h2 class="titl d-inline-block mb-5 pb-2" data-aos="fade-up" data-aos-duration="1000">
+          الكتب الاكثر طلبا
+        </h2>
+      </div>
+      <div class="row ms-5">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <h5 class="text-light" data-aos="fade-up" data-aos-duration="1000">
+            الاكثر تقييم
+          </h5>
+
+          <div class="text-light d-flex align-items-center mb-3 mt-4" data-bs-toggle="modal"
+            data-bs-target="#exampleModal30" data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/shaitan.jpg" class="w-25 me-2 sh" alt="" />
+            <div class="">
+              <p class="arab fs-6">الشيطان يحكي</p>
+              <p class="fw-bold">90EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal9"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/father.jpeg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">الاب الغني والاب الفقير</p>
+              <p class="fw-bold">100EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal10"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/fanellamobalah.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">فن اللامبارلاه</p>
+              <p class="fw-bold">100EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal20"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/quran.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">رسائل من القران</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal21"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/elnaby.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">رسائل من النبي</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal23"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/elsahaba.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">رسائل من الصحابة</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <h5 class="text-light" data-aos="fade-up" data-aos-duration="1000">
+            الاكثر مبيعا
+          </h5>
+          <div class="text-light d-flex align-items-center mb-3 mt-4" data-bs-toggle="modal"
+            data-bs-target="#exampleModal24" data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/entihkrestos.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">انتيخريستوس</p>
+              <p class="fw-bold">90EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal25"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/arss.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">ارسس</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal26"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/arss2.jpeg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">ارسس2</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/zekola.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">ارض زيكولا</p>
+              <p class="fw-bold">70EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal1"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/amareta.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">اماريتا</p>
+              <p class="fw-bold">75EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal2"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/wady-elzeab.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">وادي الذئاب المنسية</p>
+              <p class="fw-bold">75EGP</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <h5 class="text-light" data-aos="fade-up" data-aos-duration="1000">
+            العروض
+          </h5>
+          <div class="text-light d-flex align-items-center mb-3 mt-4" data-bs-toggle="modal"
+            data-bs-target="#exampleModal4" data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/khouf.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">خوف</p>
+              <p class="fw-bold">70EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal5"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/khouf2.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">خوف2</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal6"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/khouf3.png" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">خوف3</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal27"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/garten1.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">قواعد جارتين</p>
+              <p class="fw-bold">70EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal29"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/garten2.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">دقات الشامو</p>
+              <p class="fw-bold">70EGP</p>
+            </div>
+          </div>
+          <div class="text-light d-flex align-items-center mb-3" data-bs-toggle="modal" data-bs-target="#exampleModal28"
+            data-aos="fade-up" data-aos-duration="1000">
+            <img src="assets/imgs/garten3.jpg" class="w-25 sh me-2" alt="" />
+            <div class="">
+              <p class="arab fs-6">امواج اكما</p>
+              <p class="fw-bold">80EGP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- -------------------------------------------------------- Section5 End ------------------------------------------------------------------- -->
+
+  <hr />
+  <!-- -------------------------------------------------------- Section6 Start ------------------------------------------------------------------- -->
+
+  <section id="contract" class="mt-5 mb-5 text-center" dir="rtl">
+    <div class="container" data-aos="fade-up" data-aos-duration="1000">
+      <button class="btn booot sh" data-bs-toggle="collapse" data-bs-target="#collapseExample">
+        سياسة الخدمة
+      </button>
+      <button class="btn btn-dark w-25 sh" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample">
+        السلة<i class="fa-solid fa-cart-shopping"></i>
+      </button>
+
+      <div class="collapse" id="collapseExample">
+        <div class="card card-body w-100 bg-dark text-light mt-5">
+          <h5 class="text-center text-danger mb-4 d-inline-block">
+            سياسة ارجاع المنتجات
+          </h5>
+
+          <div class="accordion" id="accordionPanelsStayOpenExample">
+            <div class="accordion-item bg-dark text-light">
+              <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+                <button class="accordion-button collapsed bg-danger text-light arab" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                  aria-controls="panelsStayOpen-collapseOne">
+                  مدة الاسترجاع
+                </button>
+              </h2>
+              <div id="panelsStayOpen-collapseOne" class="accordion-collapse"
+                aria-labelledby="panelsStayOpen-headingOne">
+                <div class="accordion-body">
+                  <p class="arab">
+                    يمكن ارجاع المنتجات خلال 15 يوم من الشراء
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bg-dark text-light">
+              <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+                <button class="accordion-button collapsed bg-danger text-light arab" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                  aria-controls="panelsStayOpen-collapseTwo">
+                  الحفاظ على المنتح
+                </button>
+              </h2>
+              <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse arab"
+                aria-labelledby="panelsStayOpen-headingTwo">
+                <div class="accordion-body arab">
+                  <p class="arab">
+                    برجاء الحفاظ علي المنتح لكي تستطيع ارجاعه
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item bg-dark text-light">
+              <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+                <button class="accordion-button collapsed bg-danger text-light arab" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+                  aria-controls="panelsStayOpen-collapseThree">
+                  تقييم المنتجات
+                </button>
+              </h2>
+              <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse"
+                aria-labelledby="panelsStayOpen-headingThree">
+                <div class="accordion-body arab">
+                  في حال وجود عيب فالمنتج يمكنك تقييم المنتج واستبداله
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- -------------------------------------------------------- Section6 End ------------------------------------------------------------------- -->
+
+  <hr />
+  <!-- -------------------------------------------------------- Section7 Start ------------------------------------------------------------------- -->
+
+
+  <section id="services" class="mb-5">
+    <div class="container mt-4">
+      <div class="d-flex justify-content-center">
+        <h2 class="titl d-inline-block arab" data-aos="fade-up" data-aos-duration="1000">خدماتنا</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-5 col-md-5 col-sm-12">
+          <dotlottie-wc data-aos="zoom-in-right" data-aos-duration="1000" class="ani mt-2"
+            src="https://lottie.host/c1fde9fa-6f1b-457f-ac6b-e14113ca68d1/v2DBhcdMuq.lottie" speed="1" autoplay
+            loop></dotlottie-wc>
+        </div>
+        <div class="col-lg-7 col-md-5 col-sm-12 pt-5" data-aos="zoom-in-left" data-aos-duration="1000">
+          <h4 class="arab mt-5 text-center">تسوق عن طريق الموبايل</h4>
+          <p class="text-center arab text-light">
+            يوجد لدينا خدمات وعروض خاصة بالتسوق الالكتروني من خلال تطبيقات
+            موبايل وسطح مكتب او مواقع ويب
+          </p>
+        </div>
+      </div>
+
+      <div class="row" dir="rtl">
+        <div class="col-lg-5 col-md-5 col-sm-12">
+          <dotlottie-wc data-aos="zoom-in-left" data-aos-duration="1000" class="ani mt-2"
+            src="https://lottie.host/f214cd7e-7ee0-405d-9e8a-30f2cb81a665/75Z24ElPH8.lottie" speed="1" autoplay
+            loop></dotlottie-wc>
+        </div>
+        <div class="col-lg-7 col-md-5 col-sm-12 pt-5" data-aos="zoom-in-right" data-aos-duration="1000">
+          <h4 class="arab mt-5 text-center">التوصيل والشحن حتى باب المنزل</h4>
+          <p class="text-center arab text-light">
+            يوجد لدينا خدمة توصيل الي باب المنزل في اي مكان واي محافظة باسرع
+            وقت مع مراعاة الحفاظ عالمنتج خلال شحنه
+          </p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-5 col-md-5 col-sm-12">
+          <dotlottie-wc data-aos="zoom-in-right" data-aos-duration="1000" class="ani mt-2"
+            src="https://lottie.host/391815ed-6280-4704-86bf-b03bcd8e8dc2/thJa7fvKN3.lottie" speed="1" autoplay
+            loop></dotlottie-wc>
+        </div>
+        <div class="col-lg-7 col-md-5 col-sm-12 pt-5" data-aos="zoom-in-left" data-aos-duration="1000">
+          <h4 class="arab mt-5 text-center">جميع وسائل الدفع اونلاين</h4>
+          <p class="text-center arab text-light">
+            لدينا جميع وسائل الدفع الالكتروني سواء فودافون او اورانج او اتصالات او وي كاش او انستا باي او
+            فوري او  تحويل بنكي
+          </p>
+        </div>
+      </div>
+
+      <div class="row" dir="rtl">
+        <div class="col-lg-5 col-md-5 col-sm-12">
+          <dotlottie-wc data-aos="zoom-in-left" data-aos-duration="1000" class=" ani mt-2"
+            src="https://lottie.host/0a9312a3-9e68-48a1-87bf-69ae5bda802f/9MWHedVxNp.lottie" speed="1" autoplay
+            loop></dotlottie-wc>
+        </div>
+        <div class="col-lg-7 col-md-5 col-sm-12 pt-5" data-aos="zoom-in-right" data-aos-duration="1000">
+          <h4 class="arab mt-5 text-center">خدمة العملاء</h4>
+          <p class="text-center arab text-light">
+            لدينا خدمة عملاء متواجدة مع العميل طول اليوم للرد عالاستفسارات وتاكيد الطلبات وللشكاوي عن عيوب
+            المنتجات ان وجدت
+          </p>
+        </div>
+      </div>
+
+
+    </div>
+    </div>
+  </section>
+  <!-- -------------------------------------------------------- Section7 End ------------------------------------------------------------------- -->
+
+
+
+  <!-- -------------------------------------------------------- Footer Start ------------------------------------------------------------------- -->
+
+
+  <footer class="text-light bg-dark">
+    <div class="container">
+      <div class=" d-flex justify-content-center">
+        <img class=" mt-5 " src="assets/imgs/logo.png" alt="logo" width="170px" height="80px" />
+      </div>
+      <div class="d-flex justify-content-center mt-5">
+        <div class=" d-flex justify-content-center ">
+          <div class="col ico sh">
+            <i class="fa-brands fa-facebook fa-beat-fade"></i>
+
+          </div>
+          <div class="col ico sh">
+            <i class="fa-brands fa-instagram fa-beat-fade"></i>
+
+          </div>
+          <div class="col ico sh">
+            <i class="fa-brands fa-telegram fa-beat-fade"></i>
+
+          </div>
+          <div class="col ico sh">
+            <i class="fa-brands fa-whatsapp fa-beat-fade"></i>
+
+          </div>
+          <div class="col ico sh">
+            <i class="fa-brands fa-google fa-beat-fade"></i>
+
+          </div>
+
+        </div>
+
+      </div>
+      <div class="d-flex justify-content-center mt-5">
+        <p class="fs mb-5">&copy; ALL RIGHT RESERVED BY ELHKMDAR BOOK SHOP</p>
+
+
+      </div>
+
+
+
+    </div>
+
+
+
+
+
+
+
+  </footer>
+  <!-- -------------------------------------------------------- Footer End ------------------------------------------------------------------- -->
+
+
+  <!-- offcanvas -->
+  <div class="offcanvas offcanvas-start container " tabindex="-1" id="offcanvasExample" dir="rtl"
+    aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h4 class="offcanvas-title" id="offcanvasExampleLabel">الطلبات</h4>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body container">
+      <div class="text-center">
+        <img src="assets/imgs/zekola.jpg" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal11" />
+        <p class="arab">رواية ارض زيكولا</p>
+        <span class="fw-bold text-black">70 EGP</span>
+      </div>
+
+      <hr />
+
+      <div class="text-center">
+        <img src="assets/imgs/amareta.jpg" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal22" />
+        <p class="arab">رواية اماريتا ارض زيكولا2</p>
+        <span class="fw-bold text-black">75 EGP</span>
+      </div>
+
+      <hr />
+
+      <div class="text-center">
+        <img src="assets/imgs/wady-elzeab.jpg" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal33" />
+        <p class="arab">رواية وادي الذئاب المنسية ارض زيكولا3</p>
+        <span class="fw-bold text-black">75 EGP</span>
+      </div>
+
+      <hr />
+
+      <div class="text-center">
+        <img src="assets/imgs/khouf.jpg" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal44" />
+        <p class="arab">رواية خوف</p>
+        <span class="fw-bold text-black">80 EGP</span>
+      </div>
+
+      <hr />
+
+      <div class="text-center">
+        <img src="assets/imgs/khouf2.jpg" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal55" />
+        <p class="arab">رواية خوف2</p>
+        <span class="fw-bold text-black">70 EGP</span>
+      </div>
+
+      <hr />
+
+      <div class="text-center">
+        <img src="assets/imgs/khouf3.png" class="offcan-img" alt="zekola" width="200px" height="250px"
+          data-bs-toggle="modal" data-bs-target="#exampleModal66" />
+        <p class="arab">رواية خوف3</p>
+        <span class="fw-bold text-black">80 EGP</span>
+      </div>
+      <hr />
+      <h4 class="text-center" dir="rtl">الاجمالي: 450 EGP</h4>
+      <hr />
+      <div class="text-center">
+        <button class="btn-dark w-50">تأكيد الشراء</button>
+      </div>
+    </div>
+  </div>
+  <!-- /offcanvas -->
+
+  <!-- modal1 -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/zekola.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/zecola-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية ارض زيكولا</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal -->
+
+  <!-- modal2 -->
+  <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls1" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/amareta.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/amareta-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls1"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls1"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية اماريتا ارض زيكولا2</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>75EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal2 -->
+
+  <!-- modal3 -->
+  <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls2" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/wady-elzeab.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/wady-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls2"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls2"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية وادي الذئاب المنسية ارض زيكولا3</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>75EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal3 -->
+
+  <!-- modal4 -->
+  <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls3" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/youtopia.png" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/youtopia-back.png" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls3"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls3"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية يوتوبيا</h4>
+                <p class="arab">رواية خيالية للكاتب احمد خالد توفيق</p>
+                <p>100EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal4 -->
+  <!-- modal5 -->
+  <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls4" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf1-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls4"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls4"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal5 -->
+  <!-- modal6 -->
+  <div class="modal fade" id="exampleModal5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-danger">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls5" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf2.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf2-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls5"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls5"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف2</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal6 -->
+  <!-- modal7 -->
+  <div class="modal fade" id="exampleModal6" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-danger">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls6" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf3.png" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf3-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls6"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls6"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف3</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal7 -->
+  <!-- modal8 -->
+  <div class="modal fade" id="exampleModal7" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls7" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/ajej.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/ajej-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls7"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls7"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية اجيج</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>75EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal8 -->
+
+  <!-- modal9 -->
+  <div class="modal fade" id="exampleModal9" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls9" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/father.jpeg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/father-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls9"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls9"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">الاب الغني ةالاب الفقير</h4>
+                <p class="arab">كتاب تنمية بشرية للكاتب روبرت تي كيوساكي</p>
+                <p>100EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal9-->
+
+  <!-- modal10 -->
+  <div class="modal fade" id="exampleModal10" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls10" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/fanellamobalah.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/fan-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls10"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls10"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">كتاب فن اللامبالاة</h4>
+                <p class="arab">كتاب تنمية بشرية للكاتب مارك مانسون</p>
+                <p>100EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal10 -->
+
+  <!-- modal11 -->
+  <div class="modal fade" id="exampleModal20" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls20" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/quran.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/quran-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls20"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls20"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رسائل من القران</h4>
+                <p class="arab">كتاب ثقافة دينية للكاتب ادهم الشرقاوي</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal11 -->
+
+  <!-- modal12 -->
+  <div class="modal fade" id="exampleModal21" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls21" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/elnaby.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/elnaby-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls21"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls21"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رسائل من النبي</h4>
+                <p class="arab">كتاب ثقافة دينية للكاتب ادهم الشرقاوي</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal12 -->
+  <!-- modal13 -->
+  <div class="modal fade" id="exampleModal23" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls23" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/elsahaba.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/elsahapa-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls23"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls23"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رسائل من الصحابة</h4>
+                <p class="arab">كتاب ثقافة دينية للكاتب ادهم الشرقاوي</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal13 -->
+  <!-- modal14 -->
+  <div class="modal fade" id="exampleModal24" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-danger">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls24" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/entihkrestos.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/anti-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls24"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls24"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية انتيخريستوس</h4>
+                <p class="arab">رواية خيالية للكاتب احمد خالد مصطفى</p>
+                <p>90EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal14 -->
+  <!-- modal15 -->
+  <div class="modal fade" id="exampleModal25" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-danger">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls25" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/arss.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/arss-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls25"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls25"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية ارسس</h4>
+                <p class="arab">رواية خيالية للكاتب احمد ال حمدان</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal15 -->
+  <!-- modal16 -->
+  <div class="modal fade" id="exampleModal26" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls26" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/arss2.jpeg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/arss2-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls26"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls26"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية ارسس2</h4>
+                <p class="arab">رواية خيالية للكاتب احمد ال حمدان</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--/ modal16 -->
+
+  <!-- modal17 -->
+  <div class="modal fade" id="exampleModal27" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls27" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/garten1.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/garten1-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls27"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls27"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية قواعد جارتين</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبدالحميد</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal18 -->
+  <div class="modal fade" id="exampleModal28" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls28" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/garten3.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/garten3-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls28"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls28"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية امواج اكما</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبدالحميد</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal19 -->
+  <div class="modal fade" id="exampleModal29" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls29" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/garten2.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/garten2-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls29"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls29"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية دقات الشامو</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبدالحميد</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal20 -->
+  <div class="modal fade" id="exampleModal30" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls30" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/shaitan.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/shaitan-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls30"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls30"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية الشيطان يحكي</h4>
+                <p class="arab">رواية خيالية للكاتب احمد خالد مصطفى</p>
+                <p>90EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-cart-shopping"></i>اضف الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Models -->
+
+  <!-- Cart Model 1 -->
+  <div class="modal fade" id="exampleModal11" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls11" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/zekola.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/zecola-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls11"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls11"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية ارض زيكولا</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- /Cart Model 1 -->
+
+  <!-- Cart Model 2 -->
+  <div class="modal fade" id="exampleModal22" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls22" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/amareta.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/amareta-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls22"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls22"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية اماريتا ارض زيكولا2</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>75EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Cart Model 2 -->
+
+  <!-- Cart Model 3 -->
+  <div class="modal fade" id="exampleModal33" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls33" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/wady-elzeab.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/wady-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls33"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls33"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية وادي الذئاب المنسية ارض زيكولا3</h4>
+                <p class="arab">رواية خيالية للكاتب عمرو عبد الحميد</p>
+                <p>75EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Cart Model 3 -->
+
+  <!-- Cart Model 4 -->
+  <div class="modal fade" id="exampleModal44" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls44" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf1-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls44"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls44"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- /Cart Model 4 -->
+
+  <!-- Cart Model 5 -->
+  <div class="modal fade" id="exampleModal55" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls55" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf2.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf2-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls55"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls55"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف2</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>70EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Cart Model 5 -->
+
+  <!-- Cart Model 6 -->
+  <div class="modal fade" id="exampleModal66" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">تفاصيل الكتاب</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col">
+              <div id="carouselExampleControls66" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/imgs/khouf3.png" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/imgs/khouf3-back.jpg" class="d-block w-100 h-25 rounded" alt="..." />
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls66"
+                  data-bs-slide="prev">
+                  <i class="fa-solid fa-angles-left myicon2"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls66"
+                  data-bs-slide="next">
+                  <i class="fa-solid fa-angles-right myicon2"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="pt-5">
+                <h4 class="arab">رواية خوف3</h4>
+                <p class="arab">رواية خيالية للكاتب اسامة المسلم</p>
+                <p>80EGP</p>
+                <button class="btn-dark">
+                  <i class="fa-solid fa-trash"></i>ازالة الى السلة
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+            اغلاق
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Cart Model 6 -->
+
+  <!-- /Card Models -->
+
+  <!-- JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/all.min.js"></script>
+
+  <script src="assets/js/aos.js"></script>
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+  
+
+  <script>
+    AOS.init();
+  </script>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
